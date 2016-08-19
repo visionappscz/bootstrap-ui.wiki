@@ -4,7 +4,7 @@ Welcome to the Bootstrap UI wiki!
 
 1. Bootstrap UI shouldn't contain anything that can be easily achieved with vanilla Bootstrap.
 2. Every part of Bootstrap UI should be an opt-in extension, not a modification of Bootstrap. There is only one exception and that is basic typography.
-3. Documentation only describes actual components and the code itself (if it isn't self-explanatory). Design patterns are presented in the [Bootstrap UI Demo](https://github.com/visionappscz/demo.bootstrap-ui.com) project.
+3. Documentation only describes usage of each component. Design patterns are presented in the [Bootstrap UI Demo](https://github.com/visionappscz/demo.bootstrap-ui.com) project.
 
 ## Versioning
 
